@@ -69,7 +69,7 @@ $ highrise mybot:Bot <room ID> <API token>
 - Add support for buying items as a bot(`self.highrise.buy_item(item_id)`). It takes item id and attempts to buy this item from highrise. Note bot can only use his own wallet to buy items. Some items are not available for purchase. Take note that bots can only equip those items and not trade them, there is no use in buying items more than one time.
 - Added items and grabs helper methods for Highrise Web API: 
     - `self.webapi.get_item()`: Fetches a specific item by id.
-    - `self.webapi.get_items()`: Retrieves a list of items.
+    - `self.webapi.get_items()`: Retrieves the free items a bot may wear without owning them.
     - `self.webapi.get_grab()`: Fetches a specific grab by id.
     - `self.webapi.get_grabs()`: Retrieves a list of rooms.
 

@@ -164,7 +164,8 @@ class WebAPI:
         return await self.send_request(endpoint, GetPublicPostsResponse)
 
     async def get_item(self, item_id: str) -> GetPublicItemResponse:
-        """Fetch a single item given its item_id.
+        """Fetch a single item given its item_id: one of the free items a bot may
+        wear without owning it (see `get_items`). Any other item is not found.
 
         Args:
             item_id: The unique identifier for a item.
@@ -185,10 +186,12 @@ class WebAPI:
         item_name: str | None = None,
         category: ItemCategory | None = None,
     ) -> GetPublicItemsResponse:
-        """Fetch a list of items, can be filtered, ordered, and paginated.
+        """Fetch a list of the free items a bot may wear without owning them:
+        clothing of rarity `none`, or of rarity `common` or `uncommon` that isn't
+        tradable. It can be filtered, ordered, and paginated.
 
         Args:
-            rarity: The rarities of items to filter for, comma separated (eg: `rare,epic,legendary,none` or `rare`).
+            rarity: The rarities of items to filter for, comma separated (eg: `none,common` or `none`).
             item_name: The name of the item.
             category: The category of the item.
 
