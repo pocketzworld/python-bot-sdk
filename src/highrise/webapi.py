@@ -188,7 +188,8 @@ class WebAPI:
     ) -> GetPublicItemsResponse:
         """Fetch a list of the free items a bot may wear without owning them:
         clothing of rarity `none`, or of rarity `common` or `uncommon` that isn't
-        tradable. It can be filtered, ordered, and paginated.
+        tradable and isn't due to become tradable. It can be filtered, ordered,
+        and paginated.
 
         Args:
             rarity: The rarities of items to filter for, comma separated (eg: `none,common` or `none`).
