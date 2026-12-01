@@ -432,6 +432,7 @@ class Reward:
     category: LegacyRewardCategory
     amount: int
     reward_id: str = ""
+    # The Web API doesn't send a grab reward's item id, so this is always None.
     item_id: str | None = None
     account_bound: bool = False
     metadata: ItemMetadata | None = None
